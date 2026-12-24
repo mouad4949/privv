@@ -297,3 +297,4 @@ Mise à jour du README - 2026-12-07
 Mise à jour du README - 2026-12-08
 Mise à jour du README - 2026-12-13
 Mise à jour du README - 2026-12-20
+Mise à jour du README - 2026-12-24
